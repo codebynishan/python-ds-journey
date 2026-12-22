@@ -5,7 +5,7 @@ This repository is dedicated to tracking my daily progress as I learn and apply 
 
 ---
 
-## 📅 About the Challenge
+## 📅 About repo
 
 I’ve committed to learning and practicing **Python with Data Science** every day until the completion of course. This includes:
 
